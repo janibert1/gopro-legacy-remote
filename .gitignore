@@ -1,0 +1,8 @@
+build/
+remote1_lcd
+remote1_lcd_host
+sdcard/gpauto
+sdcard/remote1.conf
+sdcard/remote1_lcd
+*.o
+*.log

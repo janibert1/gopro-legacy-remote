@@ -1,0 +1,5 @@
+# Optional manual override for your legacy GoPro Wi-Fi Smart Remote.
+# If omitted, scheduled_capture.sh auto-discovers any nearby GoPro Wi-Fi Remote
+# on first boot and saves this file automatically.
+RC_SSID="HERO-RC-AABBCC"
+RC_BSSID="d4:d9:19:aa:bb:cc"
